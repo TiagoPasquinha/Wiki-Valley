@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=BBH+Sans+Hegarty&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap');
+*{
+    box-sizing: border-box;
+    font-family: "Roboto Mono", monospace;    
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background: url(../img/1547800.png);
+}
+
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 30px;
+}
+
+.logo h1{
+    font-family: "BBH Sans Hegarty", sans-serif;
+    color: #E0A100;
+}
+.menu{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.menu a{
+    color: #03A007;
+    text-decoration: none;
+    font-size: 20px;
+    transition: all 0.3s ease;
+}
+.menu a:hover{
+    color: rgb(95, 6, 6);
+    border-top: 4px solid rgb(65, 6, 6);
+}
+#botao{
+    background: green;
+    padding: 10px 20px;
+    color: black;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    border: none;
+}
+#botao:hover{
+    background: yellowgreen;
+}
+
+.header{
+    display: flex;
+
+    height: 600px;
+    /*background: grey;*/
+    justify-content: space-between;
+    gap: 40px;
+    padding: 20px 70px;
+    align-items: center;
+}
+.headline{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: flex-start;
+    /*border: 1px solid black;*/
+}
+.headline h2{
+    font-weight: 900;
+    font-size: 20px;
+    color: darkblue;
+    padding: 0;
+    margin: 0;
+}
+.headline p{
+    color : #d88807;
+    text-align: left;
+}
+.Talk{
+    display: flex;
+    align-items: left;
+    justify-content: center;   
+    background: green;
+    padding: 20px;
+    color: white;
+    text-transform: uppercase;
+    text-decoration: none;
+    border-radius: 5px;
+}
+.Talk:hover{
+    background: yellowgreen;
+}
+.imghead img{
+    width: 2500px;
+    border-radius: 12px;
+}
