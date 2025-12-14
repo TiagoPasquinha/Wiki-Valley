@@ -1,4 +1,19 @@
 @import url('https://fonts.googleapis.com/css2?family=BBH+Sans+Hegarty&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap');
+
+
+:root{
+    --bg: url(../img/1547801.jpg);
+    --color-light: rgba(132, 139, 200, 0.18);
+    --gren: #0aec30;
+    --white: #fff;
+    
+}
+
+.dark-mode-variables {
+    --bg: url(../img/1547800.png);
+    --color-light: rgba(0, 0, 0, 0.4);
+}
+
 *{
     box-sizing: border-box;
     font-family: "Roboto Mono", monospace;    
@@ -7,7 +22,8 @@
 }
 
 body{
-    background: url(../img/1547800.png);
+    background: var(--bg);
+    transition: background 2s ease;
 }
 
 .navbar{
@@ -52,7 +68,6 @@ body{
     display: flex;
 
     height: 600px;
-    /*background: grey;*/
     justify-content: space-between;
     gap: 40px;
     padding: 20px 70px;
@@ -63,7 +78,6 @@ body{
     flex-direction: column;
     gap: 20px;
     align-items: flex-start;
-    /*border: 1px solid black;*/
 }
 .headline h2{
     font-weight: 900;
@@ -72,10 +86,12 @@ body{
     padding: 0;
     margin: 0;
 }
+
 .headline p{
     color : #d88807;
     text-align: left;
 }
+
 .Talk{
     display: flex;
     align-items: left;
@@ -87,10 +103,39 @@ body{
     text-decoration: none;
     border-radius: 5px;
 }
+
 .Talk:hover{
     background: yellowgreen;
 }
+
 .imghead img{
     width: 2500px;
     border-radius: 12px;
+}
+
+.dark-mode {
+  background: var(--color-light);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 1.6rem;
+  width: 4.2rem;
+  cursor: pointer;
+  border-radius: 0.4rem;
+}
+
+.dark-mode i {
+  font-size: 1.2rem;
+  width: 50%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+.dark-mode i.active {
+  background-color: green;
+  color: white;
+  border-radius: 0.4rem;
 }
